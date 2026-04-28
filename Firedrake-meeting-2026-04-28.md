@@ -24,6 +24,8 @@ Apologies:
 
 ## Merge PRs
 
+* CW: https://github.com/FEniCS/ufl/pull/481
+
 ## Date of next meeting
 
 1600 UTC+0100 [2026-05-05](./Firedrake-meeting-2026-05-05)
