@@ -13,7 +13,7 @@ Date and time 2026-04-28 1600 UTC+1
 
 Present:
 
-Apologies:
+Apologies: PB
 
 ## Team catch up
 
