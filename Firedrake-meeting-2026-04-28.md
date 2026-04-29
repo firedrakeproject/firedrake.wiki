@@ -11,7 +11,7 @@ Date and time 2026-04-28 1600 UTC+1
 
 # Agenda
 
-Present:
+Present: DG, JHC, LC, DH, CW, IM, AC
 
 Apologies: PB
 
@@ -19,8 +19,15 @@ Apologies: PB
 
 ## AC: Generalise FIAT's barycentric coordinates computation: https://github.com/firedrakeproject/fiat/pull/245
 
+- The right approach is to implement the indexing in GEM
+- Need to lower this into something that works with loopy. Do it this way because we don't want to invest time into loopy.
+
 ## DG 
 `ParametrisedReducedFunctional` (https://github.com/dolfin-adjoint/pyadjoint/pull/241) and extending it to a `ParametrisedEnsembleReducedFunctional` in Firedrake adjoint.
+
+- Do we need `ParametrisedReducedFunctional` at all? Should add parameters to ReducedFunctional and allow there to be zero of them. 
+- ParametrisedReducedFunctional actually supersedes ReducedFunctional (derivative components)
+- At the same deprecate in main
 
 ## Merge PRs
 
