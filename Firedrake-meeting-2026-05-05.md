@@ -18,6 +18,7 @@ Apologies:
 
 ## Merge PRs
 
+* CW: https://github.com/firedrakeproject/firedrake/pull/5032
 
 ## Date of next meeting
 
