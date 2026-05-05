@@ -20,6 +20,8 @@ Apologies:
 
 https://github.com/firedrakeproject/firedrake/pull/5073
 
+Associated: Ubuntu 26 does not work
+
 ## Merge PRs
 
 * CW: https://github.com/firedrakeproject/firedrake/pull/5032
