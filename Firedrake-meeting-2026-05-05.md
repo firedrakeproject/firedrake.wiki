@@ -16,6 +16,10 @@ Apologies:
 
 ## Team catch up
 
+## CW: Refactor firedrake-configure
+
+https://github.com/firedrakeproject/firedrake/pull/5073
+
 ## Merge PRs
 
 * CW: https://github.com/firedrakeproject/firedrake/pull/5032
