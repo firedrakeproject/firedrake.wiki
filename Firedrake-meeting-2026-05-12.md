@@ -18,7 +18,7 @@ Apologies:
 
 ## Merge PRs
 
-### Should we merge [SubmeshHierarchy #5083](https://github.com/firedrakeproject/firedrake/pull/5083) into `release`?
+### PB: Should we merge [SubmeshHierarchy #5083](https://github.com/firedrakeproject/firedrake/pull/5083) into `release`?
 
 One could argue that Submesh is somewhat incomplete, underdocumented, and not very composable. This is a huge step (but with a small diff) towards bridging those gaps.
 
