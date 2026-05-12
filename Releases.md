@@ -18,4 +18,4 @@ Major Firedrake releases are made roughly every 6 months. The releases are (idea
 
 ### When should a patch release be made?
 
-Patch releases are made in an ad hoc fashion when they are deemed necessary. In particular they should follow shortly after fixes are submitted to `release`.
+Patch releases are made in an ad hoc fashion when they are deemed necessary. This is usually the case if there is an upstream breakage that we have to adapt to.
