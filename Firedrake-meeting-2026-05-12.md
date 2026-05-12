@@ -25,7 +25,7 @@ The demo will be an excellent point of reference on how to deal with Measure int
 
 At least two users have asked about using multigrid + Submesh since the April release. Do we want to wait until the next release?
 
-Conclusion: A change in merge policy, as we are rapidly evolving, we will start accepting new feature additions to be merged into release.
+Conclusion: A change in merge policy, as we are rapidly evolving, we will start accepting new feature additions to be merged into release, as long as they are strict additions.
 
 
 ## PB: Related PR [Fixes for multidomain form preprocessing #5089](https://github.com/firedrakeproject/firedrake/pull/5089)
@@ -51,7 +51,10 @@ I propose:
 * When we push to `release` or `main` we build every possible configuration and run a subset of the test suite. This subset will be more than `firedrake-check` and include any tests specific to that configuration (e.g. GPU+OffloadPC).
 
 DH: too many combinations
-CW: we will enumerate them and only test a subset.
+
+CW: we will explicitly enumerate them and claim that we support them, but we only test a subset of these. We will allow for commuinity configuations, but not necessarily test them.
+
+CW: we will only run certain subset of the test suite per configuation.
 
 
 ## CW: Related PR
