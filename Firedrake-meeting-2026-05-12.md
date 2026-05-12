@@ -54,6 +54,10 @@ https://github.com/firedrakeproject/firedrake/pull/5099
 
 Someone who isn't yet getting citations please do this :)
 
+## JHC & CW: `petsctools.AppContext`: https://github.com/firedrakeproject/petsctools/pull/16
+
+Looking for feedback based on the demo.
+
 ## Merge PRs
 
 ## Date of next meeting
