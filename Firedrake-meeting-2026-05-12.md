@@ -40,6 +40,10 @@ I propose:
 
 https://github.com/firedrakeproject/firedrake/pull/5099
 
+## CW: New manual release
+
+Someone who isn't yet getting citations please do this :)
+
 ## Merge PRs
 
 ## Date of next meeting
