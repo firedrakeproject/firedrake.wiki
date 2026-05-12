@@ -75,6 +75,10 @@ JHC: I will do it.
 
 Looking for feedback based on the demo.
 
+# DH: do things in the AppCtx die at the right time?
+
+# JHC: yes, we don't keep a handle of those things
+
 ## Merge PRs
 
 ## Date of next meeting
