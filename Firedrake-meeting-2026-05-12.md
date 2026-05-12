@@ -26,7 +26,7 @@ The demo will be an excellent point of reference on how to deal with Measure int
 
 At least two users have asked about using multigrid + Submesh since the April release. Do we want to wait until the next release?
 
-Conclusion: A change in merge policy, as we are rapidly evolving, we will start accepting new feature additions to be merged into release, as long as they are strict additions.
+Conclusion: A change in merge policy, as we are rapidly evolving, we will start accepting new feature additions to be merged into release, as long as they are strictly additive.
 
 
 ## PB: Related PR [Fixes for multidomain form preprocessing #5089](https://github.com/firedrakeproject/firedrake/pull/5089)
