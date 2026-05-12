@@ -25,10 +25,14 @@ The demo will be an excellent point of reference on how to deal with Measure int
 
 At least two users have asked about using multigrid + Submesh since the April release. Do we want to wait until the next release?
 
+Conclusion: A change in merge policy, as we are rapidly evolving, we will start accepting new feature additions to be merged into release.
+
+
 ## PB: Related PR [Fixes for multidomain form preprocessing #5089](https://github.com/firedrakeproject/firedrake/pull/5089)
 
 Simple fix needed in order for Irksome + Submesh work out of the box.
 
+DH: we can set `do_remove_component_tensors` conditionally in release, and undonditionally in main. In that way we make sure that we don't cause different behaviour until the next relase.
 
 ## CW: Testing configurations
 
@@ -45,6 +49,10 @@ I propose:
 * On every PR and push to `release` or `main` we run the full test suite for the 'default' configuration (Linux x86, real, double, no GPU)
 * If a PR is marked `ci:complex`, `ci:gpu`, `ci:macos`, `ci:single` etc then we run the *full* test suite for that configuration, not just `firedrake-check`
 * When we push to `release` or `main` we build every possible configuration and run a subset of the test suite. This subset will be more than `firedrake-check` and include any tests specific to that configuration (e.g. GPU+OffloadPC).
+
+DH: too many combinations
+CW: we will enumerate them and only test a subset.
+
 
 ## CW: Related PR
 
