@@ -25,6 +25,11 @@ The demo will be an excellent point of reference on how to deal with Measure int
 
 At least two users have asked about using multigrid + Submesh since the April release. Do we want to wait until the next release?
 
+## PB: Related PR [Fixes for multidomain form preprocessing #5089](https://github.com/firedrakeproject/firedrake/pull/5089)
+
+Simple fix needed in order for Irksome + Submesh work out of the box.
+
+
 ## CW: Testing configurations
 
 We now have:
