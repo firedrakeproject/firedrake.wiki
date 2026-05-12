@@ -16,11 +16,27 @@ Apologies:
 
 ## Team catch up
 
-## Merge PRs
-
-### PB: Should we merge [SubmeshHierarchy #5083](https://github.com/firedrakeproject/firedrake/pull/5083) into `release`?
+## PB: Should we merge [SubmeshHierarchy #5083](https://github.com/firedrakeproject/firedrake/pull/5083) into `release`?
 
 One could argue that Submesh is somewhat incomplete, underdocumented, and not very composable. This is a huge step (but with a small diff) towards bridging those gaps.
+
+## CW: Testing configurations
+
+We now have:
+* Linux x86, Linux ARM, macOS
+* real, complex
+* single, double
+* no GPU, CUDA
+* int32, int64 (ideally)
+
+I want to make sure that we can test them all thoroughly but without destroying our CI runners.
+
+I propose:
+* On every PR and push to `release` or `main` we run the full test suite for the 'default' configuration (Linux x86, real, double, no GPU)
+* If a PR is marked `ci:complex`, `ci:gpu`, `ci:macos`, `ci:single` etc then we run the *full* test suite for that configuration, not just `firedrake-check`
+* When we push to `release` or `main` we build every possible configuration and run a subset of the test suite (but more than `firedrake-check`).
+
+## Merge PRs
 
 ## Date of next meeting
 
