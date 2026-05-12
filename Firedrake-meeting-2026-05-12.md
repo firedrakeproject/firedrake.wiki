@@ -18,7 +18,12 @@ Apologies:
 
 ## PB: Should we merge [SubmeshHierarchy #5083](https://github.com/firedrakeproject/firedrake/pull/5083) into `release`?
 
-One could argue that Submesh is somewhat incomplete, underdocumented, and not very composable. This is a huge step (but with a small diff) towards bridging those gaps.
+The main substance of the PR is `SubmeshHierarchy`, which is a very minor feature that does not break API. 
+
+We also added the first Submesh demo, demonstrating how to solve a very simple PDE with volume-surface coupling. 
+The demo will be an excellent point of reference on how to deal with Measure intersection.
+
+At least two users have asked about using multigrid + Submesh since the April release. Do we want to wait until the next release?
 
 ## CW: Testing configurations
 
