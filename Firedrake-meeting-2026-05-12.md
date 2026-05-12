@@ -36,6 +36,10 @@ I propose:
 * If a PR is marked `ci:complex`, `ci:gpu`, `ci:macos`, `ci:single` etc then we run the *full* test suite for that configuration, not just `firedrake-check`
 * When we push to `release` or `main` we build every possible configuration and run a subset of the test suite. This subset will be more than `firedrake-check` and include any tests specific to that configuration (e.g. GPU+OffloadPC).
 
+## CW: Related PR
+
+https://github.com/firedrakeproject/firedrake/pull/5099
+
 ## Merge PRs
 
 ## Date of next meeting
