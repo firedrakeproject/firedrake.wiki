@@ -21,8 +21,6 @@ CW: I would like to break this class up into different bits that other could the
 
 https://github.com/firedrakeproject/firedrake/pull/4893
 
-## Team catch up
-
 ## Team catch up (if time)
 
 ## Merge PRs
