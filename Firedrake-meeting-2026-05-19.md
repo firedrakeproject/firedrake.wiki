@@ -27,6 +27,12 @@ https://github.com/firedrakeproject/firedrake/pull/5117
 
 Also, for everyone's information, https://github.com/firedrakeproject/firedrake/pull/5121
 
+## JHC / DS: `AuxiliaryOperatorSNES`
+
+https://github.com/firedrakeproject/firedrake/pull/5119
+
+Nonlinear preconditioning / Richardson iterations, with a demo for the Allen-Cahn equation.
+
 ## Team catch up (if time)
 
 ## Merge PRs
