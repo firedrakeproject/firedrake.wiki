@@ -14,7 +14,11 @@ Present:
 
 Apologies:
 
-## Item 1
+## Correctly checkpoint `Control` values on the tape.
+
+* Original issue: https://github.com/firedrakeproject/firedrake/issues/5082
+* Pyadjoint PR: https://github.com/dolfin-adjoint/pyadjoint/pull/257
+* Firedrake test: https://github.com/firedrakeproject/firedrake/pull/5157
 
 ## Team catch up (if time)
 
