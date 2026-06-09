@@ -14,7 +14,7 @@ Present:
 
 Apologies:
 
-## Correctly checkpoint `Control` values on the tape.
+## Correctly checkpoint `Control` values on the tape (JHC for Stephan/Sia/G-ADOPT).
 
 * Original issue: https://github.com/firedrakeproject/firedrake/issues/5082
 * Pyadjoint PR: https://github.com/dolfin-adjoint/pyadjoint/pull/257
