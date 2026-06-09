@@ -16,9 +16,9 @@ Apologies:
 
 ## Correctly checkpoint `Control` values on the tape (JHC for Stephan/Sia/G-ADOPT).
 
-* Original issue: https://github.com/firedrakeproject/firedrake/issues/5082
-* Pyadjoint PR: https://github.com/dolfin-adjoint/pyadjoint/pull/257
-* Firedrake test: https://github.com/firedrakeproject/firedrake/pull/5157
+* Original issue: [firedrake#5082](https://github.com/firedrakeproject/firedrake/issues/5082)
+* Pyadjoint PR: [pyadjoint#257](https://github.com/dolfin-adjoint/pyadjoint/pull/257)
+* Firedrake PR pointing at `release` with tests: [firedrake#5157](https://github.com/firedrakeproject/firedrake/pull/5157) (explanation of tests is in the original Firedrake PR pointing at `main` [firedrake#5093](https://github.com/firedrakeproject/firedrake/pull/5093)).
 
 ## Team catch up (if time)
 
