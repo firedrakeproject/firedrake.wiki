@@ -21,6 +21,7 @@ Apologies:
 ## Merge PRs
 
 * CW: https://github.com/FEniCS/ufl/pull/481/changes (added tests)
+* JHC/DRS: https://github.com/firedrakeproject/firedrake/pull/5119
 
 ## Date of next meeting
 
