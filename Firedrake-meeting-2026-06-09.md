@@ -21,7 +21,7 @@ Apologies:
 ## Merge PRs
 
 * CW: https://github.com/FEniCS/ufl/pull/481/changes (added tests)
-* JHC/DRS: https://github.com/firedrakeproject/firedrake/pull/5119
+* JHC/DRS: https://github.com/firedrakeproject/firedrake/pull/5119 (previously reviewed. Now has manual page and bikeshedding names).
 
 ## Date of next meeting
 
