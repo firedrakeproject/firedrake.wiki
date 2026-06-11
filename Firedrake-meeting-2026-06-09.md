@@ -28,7 +28,7 @@ TLDR: The checkpoint manager was deleting the new value of `Control` after each 
 - make pyadjoint minor release first, let it upload to pypi
 - Firedrake tests need fixing - merge to release branch. Now the release branch works, but the firedrake release will not.
 - make firedrake point release (these need to be done quickly)
-- Then merge firedrake main into release
+- Then merge firedrake release into main
 - Future discussion: change release policy to set upper bounds
 
 ## Team catch up (if time)
