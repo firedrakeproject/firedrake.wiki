@@ -14,6 +14,10 @@ Present:
 
 Apologies:
 
+## LC/DH: Need someone to cover on 29th/30th June
+
+We have a summer student starting and we're both away for these days - can CW/JHC meet and help her get set up with Firedrake.
+
 
 ## Merge PRs
 
