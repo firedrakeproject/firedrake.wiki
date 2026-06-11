@@ -10,7 +10,7 @@ Date and time 2026-06-09 1600 UTC+1
 
 # Agenda
 
-Present:
+Present: LC, JHC, SK, CJ, DH, AG, PB, IM, RK
 
 Apologies:
 
@@ -21,6 +21,15 @@ TLDR: The checkpoint manager was deleting the new value of `Control` after each 
 * Original issue: [firedrake#5082](https://github.com/firedrakeproject/firedrake/issues/5082)
 * Pyadjoint PR: [pyadjoint#257](https://github.com/dolfin-adjoint/pyadjoint/pull/257)
 * Firedrake PR pointing at `release` with tests: [firedrake#5157](https://github.com/firedrakeproject/firedrake/pull/5157) (explanation of tests is in the original Firedrake PR pointing at `main` [firedrake#5093](https://github.com/firedrakeproject/firedrake/pull/5093)).
+
+- single memory checkpointing didn't work
+- rerunning with different control value doesn't run with new control value
+- fix in pyadjoint (make an attribute public) - approved, merge this into main
+- make pyadjoint minor release first, let it upload to pypi
+- Firedrake tests need fixing - merge to release branch. Now the release branch works, but the firedrake release will not.
+- make firedrake point release (these need to be done quickly)
+- Then merge firedrake main into release
+- Future discussion: change release policy to set upper bounds
 
 ## Team catch up (if time)
 
