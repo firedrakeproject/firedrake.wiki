@@ -55,7 +55,7 @@ fi
 
 # Checkout firedrake-configure branch
 cd petsc
-git checkout $(python3 ${FIREDRAKE_CONFIGURE} --no-package-manager --show-petsc-version)
+git checkout $(python3 ${FIREDRAKE_CONFIGURE} --os unknown --show-petsc-version)
 
 # Configure PETSc, using the default Firedrake configuration
 # as a guide but picking up all externals from system modules
