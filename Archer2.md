@@ -11,7 +11,7 @@ Some general points to note about the following scripts.
 The following script will build a Firedrake compatible PETSc using package versions available from the system modules.
 
 Custom PETSc configurations can be built by modifying the arguments to `${PETSC_DIR}/configure`, e.g. adding `--with-64-bit-indices`.
-For a complex Firedrake add `--with-scalar-type=complex`, and remove the `--with-hypre` arguments. As of January 2026 the `mumps/5.8.1` module doesn't link properly to a complex PETSc, so the `--with-mumps` arguments should also be removed in this case
+For a complex Firedrake add `--with-scalar-type=complex`, and remove the `--with-hypre` arguments. As of January 2026 the `mumps/5.8.1` module doesn't link properly to a complex PETSc, so the `--with-mumps` arguments should also be removed in this case.
 
 ```bash
 #!/usr/bin/env bash
@@ -59,7 +59,7 @@ git checkout $(python3 ${FIREDRAKE_CONFIGURE} --no-package-manager --show-petsc-
 
 # Configure PETSc, using the default Firedrake configuration
 # as a guide but picking up all externals from system modules
-# (dropping suitsparse as unavailable)
+# (dropping suitesparse as unavailable)
 
 OPTFLAGS='-O3 -march=native -mtune=native -fPIC'
 
