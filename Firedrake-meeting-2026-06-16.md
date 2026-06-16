@@ -26,6 +26,12 @@ pyadjoint [#248](https://github.com/dolfin-adjoint/pyadjoint/pull/248) + firedra
 
 * CW: https://github.com/firedrakeproject/firedrake/pull/5182
 
+## Discussion Points from SiaG: Adjoint taping issues, appctx and projection
+
+- Stale appctx during adjoint replay. When an annotated NLVS carries an appctx, the replay machinery deep-copies the form coefficients but leaves the appctx pointing at the originals, so a preconditioner like MassInvPC sees end-of-run values on replay. Real case is a fieldsplit Stokes Schur complement where the viscosity is orders of magnitude off and the pressure solve diverges. There are two PRs because the code exists in two forms: [#5171](https://github.com/firedrakeproject/firedrake/pull/5171) fixes the legacy cloning path on `release` and is the actual bug fix, [#5170](https://github.com/firedrakeproject/firedrake/pull/5170) reinstates the same fix against Josh's `nlvs-hessian-fix` ([#4638](https://github.com/firedrakeproject/firedrake/pull/4638)) which retires the methods #5171 patches, and also covers the TLM path. Connor's alternative on #5171 is to teach the linear solver path to accept appctx so the pop and the default_appctx fallback become unnecessary. Want to settle: minimal contained fix into release now versus holding for the linear-solver change, and how #5170 folds into #4638. And generally for Josh/Angus/... to be aware of this issue.
+
+- Projection annotation. Several distinct faults. Solver parameters passed to `project` were never recorded on the block, so replay and adjoint silently used the global defaults ([#5172](https://github.com/firedrakeproject/firedrake/issues/5172), fixed by [#5175](https://github.com/firedrakeproject/firedrake/pull/5175)). Direct `Projector(...).project()` is not taped at all ([#5176](https://github.com/firedrakeproject/firedrake/issues/5176)). There are two forward paths (same-space assigns, cross-space solves) and three entry points. #5175 is a contained record-the-parameters fix that works but cannot capture slate inverse or constant_jacobian and does nothing for #5176. Question is whether to redesign around a block that holds the Projector (like SupermeshProjectBlock), which reshapes the same `blocks/solving.py` Josh's #4638 rewrites, so it wants building on top of that refactor.
+
 ## Date of next meeting
 
 1600 UTC+0100 [2026-06-23](./Firedrake-meeting-2026-06-23)
