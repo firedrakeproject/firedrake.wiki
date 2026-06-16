@@ -48,6 +48,8 @@ We should let Gusto people know, as they have been unable to do interpolation in
 * TSFC https://github.com/firedrakeproject/firedrake/pull/5184
 * FInAT https://github.com/firedrakeproject/fiat/pull/252
 
+## DG: Review changes to `ReducedFunctional` and discuss integrating TAO solver with `EnsembleReducedFunctional`
+
 ## Merge PRs
 
 * CW: https://github.com/firedrakeproject/firedrake/pull/5182
