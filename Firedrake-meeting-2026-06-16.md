@@ -35,7 +35,7 @@ https://github.com/firedrakeproject/firedrake/issues/5177
 
 The current default (`restrict=False, pre_apply_bcs=True`) poses the problem on the full space, and the BCs are directly imposed on the initial guess so there's no need to update them. However, the method is flawed: 
 
-a. It allows the PC to couple BCs with the interior (e.g. GAMG does not solve the identity block on the BC rows exactly), and this spoils the BC values.
+a. It allows the PC to couple BCs with the interior (e.g. GAMG does not solve the identity block on the BC rows exactly), and this spoils the BC values, without the possiblity of correcting them.
 
 b. It can silently lead to bad initial guesses with sharp gradients that cause NaN in the first residual.
 
