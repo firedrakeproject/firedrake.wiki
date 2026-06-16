@@ -94,4 +94,4 @@ Should probably do the same thing for pyadjoint. Also reconcile release/main/ver
 
 ## Date of next meeting
 
-1600 UTC+0100 [2026-06-23](./Firedrake-meeting-2026-06-23)
+1500 UTC+0100 [2026-06-23](./Firedrake-meeting-2026-06-23)
