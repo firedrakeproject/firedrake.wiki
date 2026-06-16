@@ -34,7 +34,9 @@ pyadjoint [#248](https://github.com/dolfin-adjoint/pyadjoint/pull/248) + firedra
 https://github.com/firedrakeproject/firedrake/issues/5177
 
 The current default (`restrict=False, pre_apply_bcs=True`) is flawed: 
+
 a. BC dofs are set on the initial guess and never update, but it allows the PC to couple BCs with the interior.
+
 b. It can silently lead to bad initial guesses with sharp gradients that cause NaN in the first residual.
 
 The proposal to set `pre_apply_bcs=restrict` and have `False` as default, which does not suffer from either a and b.
