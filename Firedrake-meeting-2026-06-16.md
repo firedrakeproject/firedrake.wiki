@@ -28,10 +28,27 @@ pyadjoint [#248](https://github.com/dolfin-adjoint/pyadjoint/pull/248) + firedra
 
 - Projection annotation. Several distinct faults. Solver parameters passed to `project` were never recorded on the block, so replay and adjoint silently used the global defaults ([#5172](https://github.com/firedrakeproject/firedrake/issues/5172), fixed by [#5175](https://github.com/firedrakeproject/firedrake/pull/5175)). Direct `Projector(...).project()` is not taped at all ([#5176](https://github.com/firedrakeproject/firedrake/issues/5176)). There are two forward paths (same-space assigns, cross-space solves) and three entry points. #5175 is a contained record-the-parameters fix that works but cannot capture slate inverse or constant_jacobian and does nothing for #5176. Question is whether to redesign around a block that holds the Projector (like SupermeshProjectBlock), which reshapes the same `blocks/solving.py` Josh's #4638 rewrites, so it wants building on top of that refactor.
 
+
+## PB: Change default model for DirichletBC
+
+https://github.com/firedrakeproject/firedrake/issues/5177
+
+The current default (`restrict=False, pre_apply_bcs=True`) is flawed: 
+a. BC dofs are set on the initial guess and never update, but it allows the PC to couple BCs with the interior.
+b. It can silently lead to bad initial guesses with sharp gradients that cause NaN in the first residual.
+
+The proposal to set `pre_apply_bcs=restrict` and have `False` as default, which does not suffer from either a and b.
+The other method that we should keep is `pre_apply_bcs=restrict=True`, which only suffers from b, as b is inherent to restrict=True (we cannot set `restrict=True` with `pre_apply_bcs=False` becuse `restrict` is unable to update the BC values)
+
+## PB: Interpolation into EnrichedElement
+We should let Gusto people know, as they have been unable to do interpolation into RTCF elements. 
+
+* TSFC https://github.com/firedrakeproject/firedrake/pull/5184
+* FInAT https://github.com/firedrakeproject/fiat/pull/252
+
 ## Merge PRs
 
 * CW: https://github.com/firedrakeproject/firedrake/pull/5182
-
 
 ## Date of next meeting
 
