@@ -37,7 +37,7 @@ The current default (`restrict=False, pre_apply_bcs=True`) poses the problem on 
 
 a. Assumes that SNES updates satisfy homogeneous BCs, but sometimes the PC might couple BCs with the interior (e.g. GAMG does not solve the identity block on the BC rows exactly), and this spoils the BC values, without the possiblity of correcting them.
 
-b. It can silently lead to bad initial guesses with sharp gradients that cause NaN in the first residual. E.g. for Navier-Stokes on a lid-driven cavity, an initial guess u=0 will not be respected, hence the initial Jacobian is not Stokes.
+b. It can silently lead to bad initial guesses with sharp gradients that cause NaN in the first residual. (E.g. for Navier-Stokes on a lid-driven cavity, an initial guess u=0 will not be respected, hence the initial Jacobian is not Stokes.)
 
 The proposal to set `pre_apply_bcs=restrict=False` as default, which does not suffer from either a and b.
 If we want to be able to restrict, the other method that we should keep is `pre_apply_bcs=restrict=True`, which only suffers from b, as b is inherent to `restrict=True` (we cannot set `restrict=True` with `pre_apply_bcs=False` because `restrict` is unable to update the BC values).
