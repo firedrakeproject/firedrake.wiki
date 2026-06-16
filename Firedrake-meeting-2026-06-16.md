@@ -39,8 +39,8 @@ a. Assumes that SNES updates satisfy homogeneous BCs, but sometimes the PC might
 
 b. It can silently lead to bad initial guesses with sharp gradients that cause NaN in the first residual.
 
-The proposal to set `pre_apply_bcs=restrict` and have `False` as default, which does not suffer from either a and b.
-The other method that we should keep is `pre_apply_bcs=restrict=True`, which only suffers from b, as b is inherent to `restrict=True` (we cannot set `restrict=True` with `pre_apply_bcs=False` because `restrict` is unable to update the BC values).
+The proposal to set `pre_apply_bcs=restrict=False` as default, which does not suffer from either a and b.
+If we want to be able to restrict, the other method that we should keep is `pre_apply_bcs=restrict=True`, which only suffers from b, as b is inherent to `restrict=True` (we cannot set `restrict=True` with `pre_apply_bcs=False` because `restrict` is unable to update the BC values).
 
 ## PB: Interpolation into EnrichedElement
 We should let Gusto people know, as they have been unable to do interpolation into RTCF elements. 
