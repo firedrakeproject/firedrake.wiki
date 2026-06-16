@@ -12,7 +12,7 @@ Date and time 2026-06-16 1600 UTC+1
 
 Present:
 
-Apologies:
+Apologies: JHC
 
 ## LC/DH: Need someone to cover on 29th/30th June
 
