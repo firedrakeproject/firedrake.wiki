@@ -18,10 +18,13 @@ Apologies:
 
 We have a summer student starting and we're both away for these days - can CW/JHC meet and help her get set up with Firedrake.
 
+## SG: PRs
+
+pyadjoint [#248](https://github.com/dolfin-adjoint/pyadjoint/pull/248) + firedrake [#5168](https://github.com/firedrakeproject/firedrake/pull/5168): fixes the SingleMemoryStorageSchedule clearing bugs from [#211](https://github.com/dolfin-adjoint/pyadjoint/issues/211) and [#260](https://github.com/dolfin-adjoint/pyadjoint/issues/260) by keeping checkpoints until a reverse pass revises the adjoint dependencies. The red CI isn't from this PR; it's the pre-existing [#257](https://github.com/dolfin-adjoint/pyadjoint/pull/257) breakage where the is_control guard stops controls being cleared, so the firedrake test helpers need to skip controls (folding into #5168).
 
 ## Merge PRs
 
-pyadjoint [#248](https://github.com/dolfin-adjoint/pyadjoint/pull/248) + firedrake [#5168](https://github.com/firedrakeproject/firedrake/pull/5168): fixes the SingleMemoryStorageSchedule clearing bugs from [#211](https://github.com/dolfin-adjoint/pyadjoint/issues/211) and [#260](https://github.com/dolfin-adjoint/pyadjoint/issues/260) by keeping checkpoints until a reverse pass revises the adjoint dependencies. The red CI isn't from this PR; it's the pre-existing [#257](https://github.com/dolfin-adjoint/pyadjoint/pull/257) breakage where the is_control guard stops controls being cleared, so the firedrake test helpers need to skip controls (folding into #5168).
+* CW: https://github.com/firedrakeproject/firedrake/pull/5182
 
 ## Date of next meeting
 
