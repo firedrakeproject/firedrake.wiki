@@ -49,8 +49,8 @@ Minutes:
 
 - Projection annotation. Several distinct faults. Solver parameters passed to `project` were never recorded on the block, so replay and adjoint silently used the global defaults ([#5172](https://github.com/firedrakeproject/firedrake/issues/5172), fixed by [#5175](https://github.com/firedrakeproject/firedrake/pull/5175)). Direct `Projector(...).project()` is not taped at all ([#5176](https://github.com/firedrakeproject/firedrake/issues/5176)). There are two forward paths (same-space assigns, cross-space solves) and three entry points. #5175 is a contained record-the-parameters fix that works but cannot capture slate inverse or constant_jacobian and does nothing for #5176. Question is whether to redesign around a block that holds the Projector (like SupermeshProjectBlock), which reshapes the same `blocks/solving.py` Josh's #4638 rewrites, so it wants building on top of that refactor.
 
-Minutes:
-- The correct choice for Projector is to tape the class that it delegates the method to - ensure the execution point is taped. JHC to manage. 
+    - Minutes:
+    - The correct choice for Projector is to tape the class that it delegates the method to - ensure the execution point is taped. JHC to manage. 
 
 ## PB: Change default model for DirichletBC
 
