@@ -90,6 +90,7 @@ Right now tests are only on the R space. Solution on Slack - you have to pass th
 ## Merge PRs
 
 * CW: https://github.com/firedrakeproject/firedrake/pull/5182 Approved.
+Should probably do the same thing for pyadjoint. Also reconcile release/main/versioning? Talk to Jørgen before proceeding.
 
 ## Date of next meeting
 
