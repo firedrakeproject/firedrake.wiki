@@ -2,9 +2,11 @@ To make a new release, see the process detailed [here](./Make-a-release).
 
 ### Should my change go into `main` or `release`?
 
-Since `release` is supposed to be stable w.r.t. API, only fixes and documentation changes should be merged into it. Any new features or API changes should be merged into `main`.
+Since `release` is supposed to be stable w.r.t. API, only _fixes_ and _documentation changes_ should be merged into it. Any new features or API changes should be merged into `main`.
 
-An exception to this rule is when purely additive changes are made to brand new features. In such a case it is acceptable to merge things into `release` so users can use the new functionality faster.
+Exceptions can be made for new features provided that they either:
+* _Provably_ do not modify the code paths for existing users (e.g. by adding a branch with a condition that will always evaluate to `False` for existing users).
+* Are modifications to brand new (only made available in the latest release) features. In such a case it is acceptable to merge things into `release` so users can use the new functionality faster and there is no way that established codes will break.
 
 If you want your code to be available in both `release` and `main` then you should merge your code first into `release` and then:
 1. Create a branch off `main`.
