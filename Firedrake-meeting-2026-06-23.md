@@ -17,6 +17,13 @@ Apologies:
 
 ## Merge PRs
 
+* CW: https://github.com/firedrakeproject/firedrake/pull/5143
+* CW: https://github.com/firedrakeproject/firedrake/pull/5153
+* CW/DS: https://github.com/firedrakeproject/firedrake/pull/5195
+* CW: https://github.com/firedrakeproject/firedrake/pull/5196/changes
+* CW: https://github.com/firedrakeproject/firedrake/pull/5198
+* CW: https://github.com/firedrakeproject/firedrake/pull/5058
+
 ## Date of next meeting
 
 1600 UTC+0100 [2026-06-30](./Firedrake-meeting-2026-06-30)
