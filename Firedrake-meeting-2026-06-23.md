@@ -21,6 +21,17 @@ E.g. https://github.com/firedrakeproject/firedrake/actions/runs/28013529584/job/
 
 How do we fix this for release and main?
 
+## LC: dual evaluation for derivative nodes
+
+There are two options:
+
+(easy) approximate the derivatives with finite differences (this will be exact for expressions in the polynomial space). This allows us to write the dual evaluation as a tensor contraction Q_ij f(x_j).
+Hence this will compose immediately with interpolation in Firedrake (including cross-mesh interpolation)
+
+(hard) compute derivatives of the expression and evaluate those. Will need some minor changes in TSFC. 
+Cross-mesh interpolation will be harder (multiple VOMs, or build a tensor-valued space on the VOM to evaluate all the derivatives)
+
+
 ## Merge PRs
 
 * CW: https://github.com/firedrakeproject/firedrake/pull/5143
