@@ -20,7 +20,7 @@ Apologies:
 * CW: https://github.com/firedrakeproject/firedrake/pull/5143
 * CW: https://github.com/firedrakeproject/firedrake/pull/5153
 * CW/DS: https://github.com/firedrakeproject/firedrake/pull/5195
-* CW: https://github.com/firedrakeproject/firedrake/pull/5196/changes
+* CW: https://github.com/firedrakeproject/firedrake/pull/5196
 * CW: https://github.com/firedrakeproject/firedrake/pull/5198
 * CW: https://github.com/firedrakeproject/firedrake/pull/5058
 
