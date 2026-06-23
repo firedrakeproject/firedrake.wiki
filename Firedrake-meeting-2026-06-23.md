@@ -15,6 +15,12 @@ Present:
 
 Apologies: 
 
+## CW: Netgen failures
+
+E.g. https://github.com/firedrakeproject/firedrake/actions/runs/28013529584/job/82912184839
+
+How do we fix this for release and main?
+
 ## Merge PRs
 
 * CW: https://github.com/firedrakeproject/firedrake/pull/5143
