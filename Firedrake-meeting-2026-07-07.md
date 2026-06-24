@@ -15,6 +15,10 @@ Present:
 
 Apologies:
 
+## AC/LC: Nested interpolates
+
+https://github.com/firedrakeproject/firedrake/pull/5097
+
 ## Team catch up (if time)
 
 ## Date of next meeting
