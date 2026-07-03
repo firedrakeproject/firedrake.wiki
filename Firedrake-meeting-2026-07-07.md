@@ -19,6 +19,10 @@ Apologies:
 
 https://github.com/firedrakeproject/firedrake/pull/5097
 
+## DH Allow in-place modification of coordinates via infix operators.
+
+https://github.com/firedrakeproject/firedrake/pull/5214
+
 ## Team catch up (if time)
 
 ## Date of next meeting
