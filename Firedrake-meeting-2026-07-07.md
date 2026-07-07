@@ -15,6 +15,14 @@ Present:
 
 Apologies:
 
+## CW: pyop3
+
+I need some help getting this done.
+
+https://github.com/firedrakeproject/firedrake/pull/3318
+
+https://github.com/orgs/firedrakeproject/projects/12/views/1 (see description)
+
 ## AC/LC: Nested interpolates
 
 https://github.com/firedrakeproject/firedrake/pull/5097
