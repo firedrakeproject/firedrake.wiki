@@ -27,6 +27,10 @@ https://github.com/orgs/firedrakeproject/projects/12/views/1 (see description)
 
 https://github.com/firedrakeproject/firedrake/pull/5097
 
+AC: My particle time steppers define their update expressions as nested interpolate expressions. I currently have a way of making this work using a two step approach: 1) rewrite the interpolation expression by traversing the UFL DAG and substituting every inner interpolate node with a placeholder Function and returning a mapping `{placeholder Function -> Interpolator}` 2) using `CompositeInterpolator` which wraps the outer interpolator together with the mapping from 1). `CompositeInterpolator` builds one callable per inner interpolator each writing its result directly into the placeholder Function and finally building one callable for the outer interpolation. This mechanism ensures the inner-most interpolations run first and the outer callable runs last always picking up the updated coefficients data that it relies on.
+
+I would like to review this implementation and get people's ideas on whether there's a better way to do this.
+
 ## DH Allow in-place modification of coordinates via infix operators.
 
 https://github.com/firedrakeproject/firedrake/pull/5214
