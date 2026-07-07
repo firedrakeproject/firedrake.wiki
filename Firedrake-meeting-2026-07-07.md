@@ -35,6 +35,20 @@ I would like to review this implementation and get people's ideas on whether the
 
 https://github.com/firedrakeproject/firedrake/pull/5214
 
+## PB AGENTS.md
+
+https://github.com/firedrakeproject/firedrake/pull/5219
+
+## PB prolongation MatAIJ
+
+https://github.com/firedrakeproject/firedrake/pull/5206
+
+## DirichletBC.coefficients()
+
+Happy to retarget to main
+https://github.com/firedrakeproject/firedrake/pull/5127
+
+
 ## Team catch up (if time)
 
 ## Date of next meeting
