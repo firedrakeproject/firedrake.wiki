@@ -19,6 +19,14 @@ Apologies:
 
 https://github.com/firedrakeproject/firedrake/pull/5243
 
+## AC: Writing VOM data to VTKFile
+
+https://github.com/firedrakeproject/firedrake/pull/5244
+
+I've been using this to plot particles in ParaView and it seems to work well. What do people think about this? 
+
+For reference, another solution would be to write particle data to `H5PART` files (based on `HDF5`) which a lot of particle simulation codes seem to be using.
+
 ## Team catch up (if time)
 
 ## Date of next meeting
