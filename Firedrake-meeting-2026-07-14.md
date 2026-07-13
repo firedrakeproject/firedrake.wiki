@@ -15,6 +15,10 @@ Present:
 
 Apologies:
 
+## AC: Mutable FunctionSpaces on VOMs
+
+https://github.com/firedrakeproject/firedrake/pull/5243
+
 ## Team catch up (if time)
 
 ## Date of next meeting
