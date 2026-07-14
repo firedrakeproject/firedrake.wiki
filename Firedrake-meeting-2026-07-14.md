@@ -34,6 +34,7 @@ Reviewed last week. Here I trained AI to implement new code and fix bugs in fire
 
 ## PB: Mesh adaptivity
 [Support SNES adaptivity #5213](https://github.com/firedrakeproject/firedrake/pull/5213)
+
 [Support DMPlex adaptivity #5215](https://github.com/firedrakeproject/firedrake/pull/5215)
 
 ## PB: Fix Jp + multigrid via DMKSPSetCreateOperators
