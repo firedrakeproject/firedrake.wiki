@@ -44,6 +44,10 @@ https://github.com/firedrakeproject/firedrake/pull/5189
 
 ## Team catch up (if time)
 
+## Merge PRs
+
+* CW: https://github.com/firedrakeproject/firedrake/pull/5144
+
 ## Date of next meeting
 
 1600 UTC+0100 [2026-07-21](./Firedrake-meeting-2026-07-21)
