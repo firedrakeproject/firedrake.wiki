@@ -33,6 +33,8 @@ https://github.com/firedrakeproject/firedrake/pull/5127
 Reviewed last week. Here I trained AI to implement new code and fix bugs in firedrake.adjoint.
 
 ## PB: Mesh adaptivity
+This is the design we discussed in the PETSc meeting. The diff is large (adding +500 lines each, ~half being tests), so let's just have a high-level disscusion about API and the new modules (adapt.py, redist.py)
+
 [Support SNES adaptivity #5213](https://github.com/firedrakeproject/firedrake/pull/5213)
 
 [Support DMPlex adaptivity #5215](https://github.com/firedrakeproject/firedrake/pull/5215)
