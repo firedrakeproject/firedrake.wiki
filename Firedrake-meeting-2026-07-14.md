@@ -36,6 +36,8 @@ Reviewed last week. Here I trained AI to implement new code and fix bugs in fire
 https://github.com/firedrakeproject/firedrake/pull/5213
 https://github.com/firedrakeproject/firedrake/pull/5215
 
+## PB: Fix Jp + multigrid via DMKSPSetCreateOperators
+https://github.com/firedrakeproject/firedrake/pull/5189
 
 ## Team catch up (if time)
 
