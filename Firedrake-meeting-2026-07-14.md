@@ -27,6 +27,16 @@ I've been using this to plot particles in ParaView and it seems to work well. Wh
 
 For reference, another solution would be to write particle data to `H5PART` files (based on `HDF5`) which a lot of particle simulation codes seem to be using.
 
+## PB: DirichletBC data on other spaces
+https://github.com/firedrakeproject/firedrake/pull/5127
+
+Reviewed last week. Here I trained AI to implement new code and fix bugs in firedrake.adjoint.
+
+## PB: Mesh adaptivity
+https://github.com/firedrakeproject/firedrake/pull/5213
+https://github.com/firedrakeproject/firedrake/pull/5215
+
+
 ## Team catch up (if time)
 
 ## Date of next meeting
