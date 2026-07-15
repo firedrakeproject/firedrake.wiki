@@ -16,4 +16,3 @@ Welcome to the firedrake wiki!
 
 * [Archived pages](./Archived-pages)
 * [Useful tips](./Useful-tips)
-* [Daiane](./Daiane)
