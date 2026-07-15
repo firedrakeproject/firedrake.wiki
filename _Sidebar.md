@@ -17,4 +17,3 @@
 
 * [Archived pages](./Archived-pages)
 * [Useful tips](./Useful-tips)
-* [Daiane](./Daiane)
