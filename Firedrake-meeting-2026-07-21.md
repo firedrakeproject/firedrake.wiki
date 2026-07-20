@@ -26,7 +26,7 @@ This is the design we discussed in the PETSc meeting.
 - API `u_adapt = solve(F==0, u, marking_callback=...)`
 
 [Support DMPlex adaptivity #5215](https://github.com/firedrakeproject/firedrake/pull/5215)
-- Mainly support for adaptively-refined hierarchies in `prolong`/`restrict`/`inject`
+- Support for adaptively-refined hierarchies in `prolong`/`restrict`/`inject`
 - New modules (firedrake/adapt.py, firedrake/redist.py)
 
 ## Date of next meeting
