@@ -20,11 +20,13 @@ Apologies:
 ## Merge PRs
 
 ## PB: Adaptivity
-This is the design we discussed in the PETSc meeting. The diff is large (adding +500 lines each, ~half being tests), so let's just have a high-level disscusion about API and the new modules (adapt.py, redist.py)
+This is the design we discussed in the PETSc meeting. 
 
 [Support SNES adaptivity #5213](https://github.com/firedrakeproject/firedrake/pull/5213)
+- API `u_adapt = solve(F==0, u, marking_callback=...)`
 
 [Support DMPlex adaptivity #5215](https://github.com/firedrakeproject/firedrake/pull/5215)
+- New modules (firedrake/adapt.py, firedrake/redist.py)
 
 ## Date of next meeting
 
