@@ -19,6 +19,13 @@ Apologies:
 
 ## Merge PRs
 
+## PB: Adaptivity
+This is the design we discussed in the PETSc meeting. The diff is large (adding +500 lines each, ~half being tests), so let's just have a high-level disscusion about API and the new modules (adapt.py, redist.py)
+
+[Support SNES adaptivity #5213](https://github.com/firedrakeproject/firedrake/pull/5213)
+
+[Support DMPlex adaptivity #5215](https://github.com/firedrakeproject/firedrake/pull/5215)
+
 ## Date of next meeting
 
 1600 UTC+0100 [2026-07-28](./Firedrake-meeting-2026-07-28)
