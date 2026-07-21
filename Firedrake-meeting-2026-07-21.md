@@ -17,8 +17,6 @@ Apologies:
 
 ## Team catch up (if time)
 
-## Merge PRs
-
 ## PB: Adaptivity
 This is the design we discussed in the PETSc meeting. 
 
@@ -28,6 +26,13 @@ This is the design we discussed in the PETSc meeting.
 [Support DMPlex adaptivity #5215](https://github.com/firedrakeproject/firedrake/pull/5215)
 - Support for adaptively-refined hierarchies in `prolong`/`restrict`/`inject`
 - New modules (firedrake/adapt.py, firedrake/redist.py)
+
+## BC: `RieszMapPC` for `pyadjoint.TAOSolver`
+
+- https://github.com/firedrakeproject/firedrake/pull/5268
+- https://github.com/bj-chang/pyadjoint/blob/226952b38599ade7d05594be75c290b82e19d78a/pyadjoint/optimization/tao_solver.py#L833
+
+## Merge PRs
 
 ## Date of next meeting
 
