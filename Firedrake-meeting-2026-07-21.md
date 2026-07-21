@@ -30,7 +30,7 @@ This is the design we discussed in the PETSc meeting.
 ## BC: `RieszMapPC` for `pyadjoint.TAOSolver`
 
 - https://github.com/firedrakeproject/firedrake/pull/5268
-- https://github.com/bj-chang/pyadjoint/blob/226952b38599ade7d05594be75c290b82e19d78a/pyadjoint/optimization/tao_solver.py#L833
+- https://github.com/dolfin-adjoint/pyadjoint/pull/262
 
 ## Merge PRs
 
