@@ -32,6 +32,9 @@ This is the design we discussed in the PETSc meeting.
 - https://github.com/firedrakeproject/firedrake/pull/5268
 - https://github.com/dolfin-adjoint/pyadjoint/pull/262
 
+## DG: `ReducedFunctional` with `parameters`
+- https://github.com/dolfin-adjoint/pyadjoint/pull/241
+
 ## Merge PRs
 
 ## Date of next meeting
