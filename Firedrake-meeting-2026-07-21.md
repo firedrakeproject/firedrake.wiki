@@ -47,6 +47,8 @@ https://github.com/firedrakeproject/firedrake/pull/5251
 
 ## Merge PRs
 
+* CW: https://github.com/firedrakeproject/firedrake/pull/5262
+
 ## Date of next meeting
 
 1600 UTC+0100 [2026-07-28](./Firedrake-meeting-2026-07-28)
