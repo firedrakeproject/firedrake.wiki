@@ -35,6 +35,12 @@ This is the design we discussed in the PETSc meeting.
 ## DG: `ReducedFunctional` with `parameters`
 - https://github.com/dolfin-adjoint/pyadjoint/pull/241
 
+## CW: Killing `appctx`
+
+Just a draft, bringing to the meeting so people are aware.
+
+https://github.com/firedrakeproject/firedrake/pull/5265
+
 ## Merge PRs
 
 ## Date of next meeting
