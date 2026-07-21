@@ -41,6 +41,10 @@ Just a draft, bringing to the meeting so people are aware.
 
 https://github.com/firedrakeproject/firedrake/pull/5265
 
+## CW: `OptionsManager` bits
+
+https://github.com/firedrakeproject/firedrake/pull/5251
+
 ## Merge PRs
 
 ## Date of next meeting
