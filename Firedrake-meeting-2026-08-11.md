@@ -24,6 +24,13 @@ https://github.com/firedrakeproject/fiat/pull/265/
 These are the changes to FIAT that enable a FUSE element to be used, when paired with the indiamai/fuse branch in firedrake (not ready for merging). The changes do not change any existing FIAT behaviour.
 
 They are synced with the current FUSE main.
+
+## LC: restricted function space stuff
+
+Do the maths correctly: https://github.com/firedrakeproject/firedrake/pull/5260
+
+Don't pass in the BCs: https://github.com/firedrakeproject/firedrake/pull/5285
+
 ## Merge PRs
 
 ## Date of next meeting
