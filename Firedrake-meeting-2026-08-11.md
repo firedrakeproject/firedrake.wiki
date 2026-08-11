@@ -35,11 +35,10 @@ Don't pass in the BCs: https://github.com/firedrakeproject/firedrake/pull/5285
 
 ### PB: Claude
 
-Mitigate AI-slop and enforce coding style and workflows with programs not prompts. Writing skills for PR descriptions and reviews
+[#5338](https://github.com/firedrakeproject/firedrake/pull/5338) Mitigate AI-slop and enforce coding style and workflows with programs not prompts. 
 
-https://github.com/firedrakeproject/firedrake/pull/5338
-
-https://github.com/firedrakeproject/firedrake/pull/5292
+[#5292](https://github.com/firedrakeproject/firedrake/pull/5292)
+Writing skills for PR descriptions and reviews
 
 ## Date of next meeting
 
