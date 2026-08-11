@@ -33,6 +33,13 @@ Don't pass in the BCs: https://github.com/firedrakeproject/firedrake/pull/5285
 
 ## Merge PRs
 
+### PB: Claude
+
+Mitigate AI-slop and enforce coding style and workflows with programs not prompts. Writing skills for PR descriptions and reviews
+https://github.com/firedrakeproject/firedrake/pull/5338
+
+https://github.com/firedrakeproject/firedrake/pull/5292
+
 ## Date of next meeting
 
 1600 UTC+0100 [2026-08-11](./Firedrake-meeting-2026-08-11)
