@@ -29,4 +29,4 @@ They are synced with the current FUSE main.
 
 ## Date of next meeting
 
-1600 UTC+0100 [2026-08-18](./Firedrake-meeting-2026-08-18)
+1600 UTC+0100 [2026-08-25](./Firedrake-meeting-2026-08-25)
