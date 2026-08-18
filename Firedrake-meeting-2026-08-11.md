@@ -42,4 +42,4 @@ Writing skills for PR descriptions and reviews
 
 ## Date of next meeting
 
-1600 UTC+0100 [2026-08-11](./Firedrake-meeting-2026-08-11)
+1600 UTC+0100 [2026-08-18](./Firedrake-meeting-2026-08-18)
