@@ -11,7 +11,7 @@ Date and time 2026-08-18 1600 UTC+1
 
 # Agenda
 
-Present: 
+Present: AC, IM, CW, JHC, DG, NW, PB
 
 Apologies:
 
@@ -24,6 +24,8 @@ https://github.com/firedrakeproject/fiat/pull/265/
 These are the changes to FIAT that enable a FUSE element to be used, when paired with the indiamai/fuse branch in firedrake (not ready for merging). The changes do not change any existing FIAT behaviour.
 
 They are synced with the current FUSE main.
+
+Minutes: India's got the next steps.
 
 ## Merge PRs
 
