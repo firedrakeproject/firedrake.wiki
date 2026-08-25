@@ -11,13 +11,39 @@ Date and time 2026-08-25 1600 UTC+1
 
 # Agenda
 
-Present:
+Present: DH, CW, JHC, LC, PB, AC, NW
 
 Apologies:
 
+## CCP extension till March 
+
+### Training event
+
+- Target audience: early for MSc, but good timing for PhD, incomming CCMI students.
+- Chat with Colin, combine with other CDT training events.
+- Fully online, zoom and breakout rooms.
+- One wednesday afternoon, tentatively November.
+- Annoucement, website, material, deliver it.
+
+### Documentation Hackathon in December
+
+- Term ends early (December 11) find a date that week?
+
+## New manual release
+
+JH: Can we just upload a new version?
+
+DH: Spiral might not support versioning. 
+
+CW: The owner might be Jack, he still exists in Imperial.
+
+AC needs to add herself to the list of active team members.
+
 ## Team catch up (if time)
 
+
 ## Merge PRs
+
 
 ## Date of next meeting
 
