@@ -44,6 +44,13 @@ AC needs to add herself to the list of active team members.
 
 ## Merge PRs
 
+https://github.com/firedrakeproject/firedrake/pull/5358 changes requested
+
+https://github.com/firedrakeproject/firedrake/pull/5346 sys.prefix might not be writeable, how do we know if we are running in a VENV?
+
+If we can write to sys.prefix (`os.writeable()`), we write there. Otherwise default to Path.home()
+
+Less disruptive: set environment variable to force cache clear on import "to enter debug mode".
 
 ## Date of next meeting
 
