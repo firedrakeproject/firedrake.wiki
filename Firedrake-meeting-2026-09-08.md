@@ -16,6 +16,16 @@ Present:
 
 Apologies:
 
+## CW: linkcheck
+
+Policy proposal:
+
+CI must be fully passing (including linkcheck) before anything is merged unless either of the following apply:
+1. The fix is a critical bug
+2. The code author is not a member of the core team - we don't want to put them off contributing by forcing them to think about this
+
+The reasoning is that it looks bad to always have red crosses on CI and I am the only person who fixes it. I would like to distribute the responsibility.
+
 ## Merge PRs
 
 ## Team catch up (if time)
