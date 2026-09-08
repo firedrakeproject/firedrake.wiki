@@ -12,9 +12,26 @@ Date and time 2026-09-08 1600 UTC+1
 
 # Agenda
 
-Present:
+Present: PB LC JHC CW IM AC AT AF
 
 Apologies:
+
+## Anil Tuncel (Corintis)
+
+- Q: How stable are CheckpointFiles? Can we guarantee the stability of the files and backward compatibility?
+- We don't have a specific policy for this. We try to keep backward compatibility as far as possible but this is Hard in general.
+- We test that we can still read previous files but HDF5 / PETSc may change things in future out of our control.
+
+- Q: UFL and Firedrake are very interlinked. Can we have pure UFL without Firedrake and then build Firedrake solvers from this?
+- Not currently. Would need being able to replace `ufl.Coefficient` and `firedrake.Function` type classes & similar.
+- Maybe just `ufl.replace` would work?
+- strip form data functionality does the reverse of this, it could be a good starting point.
+- Would also need to use fiat/finat for a concrete finite element class.
+
+## Ado Farsi:
+
+- Want to make all of the examples for the machine learning interfaces from recent papers are runnable with the latest Firedrake version.
+- Will be bringing a PR to the meeting in the next few weeks.
 
 ## CW: linkcheck
 
@@ -26,15 +43,19 @@ CI must be fully passing (including linkcheck) before anything is merged unless 
 
 The reasoning is that it looks bad to always have red crosses on CI and I am the only person who fixes it. I would like to distribute the responsibility.
 
+- Yes. If we test it that means we care about it so we should make sure it's passing.
+
 ## CW: appctx changes
 
 https://github.com/firedrakeproject/firedrake/pull/5428
 
 Just to make everyone aware - it's a fairly substantial API change (but 99% backwards compatible).
 
+- update on progress of recent petsctools developments.
+
 ## Merge PRs
 
-- JHC: Covariance operator fixes https://github.com/firedrakeproject/firedrake/pull/5358
+- JHC: Covariance operator fixes https://github.com/firedrakeproject/firedrake/pull/5358 - approved.
 
 ## Team catch up (if time)
 
