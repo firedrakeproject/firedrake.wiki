@@ -34,6 +34,8 @@ Just to make everyone aware - it's a fairly substantial API change (but 99% back
 
 ## Merge PRs
 
+- JHC: Covariance operator fixes https://github.com/firedrakeproject/firedrake/pull/5358
+
 ## Team catch up (if time)
 
 ## Date of next meeting
