@@ -4,7 +4,7 @@ For platforms where Apptainer/Singularity is installed it is possible to convert
 - [Perlmutter (Nersc)](./Perlmutter-(NERSC))
 - [Setting up `module load firedrake` (courtesy of G-ADOPT)](https://github.com/dsroberts/firedrake-hpc-cd)
 - [Archer2](https://github.com/firedrakeproject/firedrake/wiki/Archer2)
-- [HX2](./HX2)
+- [HX1](./HX1)
 
 ## Archive
 
