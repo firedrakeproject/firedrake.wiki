@@ -26,6 +26,12 @@ CI must be fully passing (including linkcheck) before anything is merged unless 
 
 The reasoning is that it looks bad to always have red crosses on CI and I am the only person who fixes it. I would like to distribute the responsibility.
 
+## CW: appctx changes
+
+https://github.com/firedrakeproject/firedrake/pull/5428
+
+Just to make everyone aware - it's a fairly substantial API change (but 99% backwards compatible).
+
 ## Merge PRs
 
 ## Team catch up (if time)
