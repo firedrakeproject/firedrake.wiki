@@ -19,6 +19,8 @@ Apologies:
 
 ## Merge PRs
 
+LC: https://github.com/firedrakeproject/firedrake/pull/5434
+
 ## Team catch up (if time)
 
 ## Date of next meeting
