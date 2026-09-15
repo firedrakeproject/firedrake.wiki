@@ -27,6 +27,14 @@ if typing.TYPE_CHECKING:
 
 If changes are made to existing code that does not already conform to this guide, then the code should be rewritten to be conforming as part of the change.
 
+## Documentation
+
+### Linkcheck
+
+In order for a PR to be merged then all tests including the linkcheck must be passing. If linkcheck is failing it is the responsibility of the PR author to to fix it as part of the PR. The only cases where a PR can be merged with a failing linkcheck are:
+1. The PR is authored by an external contributor (i.e. not a member of the core team). This is to avoid putting them off from contributing in future.
+2. The PR contains a critical fix (e.g. that is breaking users installations).
+
 ## Other policies
 
 * Untaped parts of the interface should raise an exception if taping is enabled ([minutes](https://github.com/firedrakeproject/firedrake/wiki/Firedrake-meeting-2025-09-24#lc-annotation-inside-pointevaluator))
