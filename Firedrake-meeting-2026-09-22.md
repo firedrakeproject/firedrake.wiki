@@ -39,6 +39,8 @@ Apologies:
 
 ## Lazy PETSc init
 
+https://github.com/firedrakeproject/petsctools/issues/51
+
 * We should use an environment variable to control this
 
 ## DH: Major release very soon
