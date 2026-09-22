@@ -13,7 +13,7 @@ Date and time 2026-09-22 1600 UTC+1
 
 # Agenda
 
-Present: CW (minuter), DH, IM, JHC, LC
+Present: CW (minuter), DH, IM, JHC, LC, PB, DG
 
 Apologies:
 
