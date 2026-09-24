@@ -4,6 +4,7 @@
 * f-strings should be preferred to the older style `%` and `.format()` string formatting methods. A possible exception to this is with large multi-line strings where `.format()` may be more readable.
 * Excessively long functions (50 lines+) should ideally be broken apart into more readable pieces.
 * `*` imports should be avoided inside the `__init__.py` files inside Firedrake. This is so that we have explicit control over what goes into the `firedrake` namespace.
+* Unicode characters should not be used for variable names as they are hard to use in many editors. Unicode is encouraged in docstrings.
 
 ### Type hinting
 
@@ -26,6 +27,20 @@ if typing.TYPE_CHECKING:
 ### Existing code
 
 If changes are made to existing code that does not already conform to this guide, then the code should be rewritten to be conforming as part of the change.
+
+## Parallel code
+
+Code that involves explicit MPI communications should use `pyop2.mpi.temp_internal_comm`. For example, instead of doing:
+```py
+gvalue = mesh.comm.allreduce(value)
+```
+Do the following instead:
+```py
+with pyop2.mpi.temp_internal_comm(mesh.comm) as icomm:
+  gvalue = icomm.allreduce(value)
+```
+
+This is because we do not want to be sending messages using the user facing comm in case of conflicts.
 
 ## Documentation
 
