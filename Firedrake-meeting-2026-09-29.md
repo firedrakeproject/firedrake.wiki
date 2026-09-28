@@ -18,6 +18,14 @@ Present:
 
 Apologies:
 
+## CW: pyop3 update
+
+## CW: appctx refactor
+
+https://github.com/firedrakeproject/firedrake/pull/5428 (post release)
+
+Note that I cannot entirely kill the appctx. It raises an interesting software design question. I have a proof of concept for review.
+
 ## Merge PRs
 
 ## Team catch up (if time)
