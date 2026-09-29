@@ -30,6 +30,13 @@ Note that I cannot entirely kill the appctx. It raises an interesting software d
 
 https://github.com/firedrakeproject/firedrake/pull/5484
 
+## PB: Slate + adjoint
+
+Slate became a BaseForm in https://github.com/firedrakeproject/firedrake/pull/4093
+
+https://github.com/danshapero/firedrake/pull/1
+
+
 ## Merge PRs
 
 ## Team catch up (if time)
