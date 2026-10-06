@@ -24,11 +24,7 @@ Agenda:
 
 https://github.com/firedrakeproject/firedrake/pull/5273
 
-From previous meeting:
-
 ## PB: Slate + adjoint
-
-Slate became a BaseForm in https://github.com/firedrakeproject/firedrake/pull/4093
 
 https://github.com/danshapero/firedrake/pull/1
 
