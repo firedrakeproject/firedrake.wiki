@@ -20,6 +20,10 @@ Apologies:
 
 Agenda:
 
+## PB: Automated Goal oriented adaptivity
+
+https://github.com/firedrakeproject/firedrake/pull/5273
+
 From previous meeting:
 
 ## PB: Slate + adjoint
