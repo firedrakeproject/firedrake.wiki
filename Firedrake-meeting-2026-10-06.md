@@ -14,15 +14,29 @@ Date and time 2026-10-06 1600 UTC+1
 
 # Agenda
 
-Present:
+Present: LC, DH, CW, IM, PB, AC, JHC
 
 Apologies:
 
 Agenda:
 
+## Firedrake training event
+- Need a registration process - try Zoom's registration feature
+- Send info to people in both MFC and CCMI CDT
+- advertise to SAMBA
+- post in slack channel
+- Get Hussam to post via cosec routes
+
 ## PB: Automated Goal oriented adaptivity
 
 https://github.com/firedrakeproject/firedrake/pull/5273
+
+
+- rename dwr.py
+- add citation to Rognes and Logg
+- use temp internal comm
+- `_dorfler_mark` appears to be non-scaling. Use a parallel sorting algorithm
+- Make docstrings legible by humans
 
 From previous meeting:
 
@@ -36,10 +50,12 @@ https://github.com/danshapero/firedrake/pull/1
 
 https://github.com/firedrakeproject/firedrake/issues/5480
 
+- yes
+
 ## Merge PRs
 
 ## Team catch up (if time)
 
 ## Date of next meeting
 
-1600 UTC+0100 [2026-10-13](./Firedrake-meeting-2026-10-13)
+1500 UTC+0100 [2026-10-13](./Firedrake-meeting-2026-10-13)
