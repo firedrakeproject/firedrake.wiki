@@ -20,6 +20,12 @@ Apologies:
 
 Agenda:
 
+## Parameterised ReducedFunctional:
+
+https://github.com/dolfin-adjoint/pyadjoint/pull/241
+
+Reviewed, just here for a PSA.
+
 ## Merge PRs
 
 ## Team catch up (if time)
