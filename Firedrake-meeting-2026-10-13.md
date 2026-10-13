@@ -14,17 +14,40 @@ Date and time 2026-10-13 1500 UTC+1
 
 # Agenda
 
-Present:
+Present: CW (minuter), PB, LC, AC, UZ, IM, JHC, EB, DH
 
 Apologies:
 
-Agenda:
+## Ed Bueler visitor, Nelder lectures
+
+* Delivering lecture series, talks on variational inequalities on Tuesdays @ 4pm.
+* Starts next Tuesday. Needs advertising to CDTs (ACTION POINT LC, AC).
+* Also tell AMCG (Earth Sciences) (ACTION POINT DH).
+* Dovetails nicely with CCMI seminar at 3pm next week.
+* Zoom casting undecided, but will be recorded.
+
+## Firedrake training
+
+* ACTION POINT CW: share with Jemma
+* ACTION POINT AC, DH: share with Will S
+* ACTION POINT CW: crack on with creating other web page for other event
+
+## UZ: ngsPETSc dependency status
+
+* DH: ngsPETSc fulfils 2 or 3 roles. Some for Firedrake, some for FEniCS, some for ngsolve.
+* Consensus: ngsPETSc code should be moved into Firedrake. But should make sure to keep netgen as an optional dependency.
 
 ## Parameterised ReducedFunctional:
 
 https://github.com/dolfin-adjoint/pyadjoint/pull/241
 
 Reviewed, just here for a PSA.
+
+## pyop3
+
+* Make a Slack announcement - `main` is now soft-frozen. Then we are going to merge pyop3.
+* Add warnings into `release` so people know.
+* ACTION POINT CW: We should create a deprecation project.
 
 ## Merge PRs
 
