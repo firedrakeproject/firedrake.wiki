@@ -25,6 +25,10 @@ Apologies:
 
 * CW: https://github.com/firedrakeproject/firedrake/pull/3318
 
+### Minutes
+- Connor wants Pablo to fix the pre-conditioner tests in the "Disabled tests" list at the bottom of the PR description.
+- Undo Gusto branch in `core.yml`
+
 ## Team catch up (if time)
 
 ## Date of next meeting
