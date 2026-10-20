@@ -11,7 +11,7 @@ Date and time 2026-10-20 1600 UTC+1
 1. DH/CW: Documentation hackathon (w/c December 14th) ([minutes](https://github.com/firedrakeproject/firedrake/wiki/Firedrake-meeting-2026-08-25#documentation-hackathon-in-december))
 1. CW: Create CCP pages for the two events and announce. (https://github.com/ccp-dcm/ccp-dcm.github.io/pull/8)
 1. ALL: Review notebooks in advance of training.
-1. LC/AC/DH: Advertise Ed Bueler lectures
+1. LC/AC/DH: Advertise Ed Bueler lectures -- Done now
 1. ANY: Migrate ngsPETSc code into Firedrake ([minutes](https://github.com/firedrakeproject/firedrake/wiki/Firedrake-meeting-2026-10-13#uz-ngspetsc-dependency-status))
 1. ANY: Create a deprecation GitHub project so we remember to go back and remove old deprecation warnings.
 
