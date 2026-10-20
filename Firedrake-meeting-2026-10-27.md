@@ -1,4 +1,4 @@
-Date and time 2026-10-20 1600 UTC+1
+Date and time 2026-10-27 1600 UTC+1
 
 # Action Items
 1. **Pick Chair and Minuter** (AC to pick)
