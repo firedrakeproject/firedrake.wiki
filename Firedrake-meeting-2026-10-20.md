@@ -17,7 +17,7 @@ Date and time 2026-10-20 1600 UTC+1
 
 # Agenda
 
-Present:
+Present: CW, DH, JHC, AC, IM, PB, LC
 
 Apologies:
 
