@@ -22,6 +22,15 @@ Apologies:
 
 ## Merge PRs
 
+PB: DirichletBC on a different space (reviewed in July)
+
+[#5127](https://github.com/firedrakeproject/firedrake/pull/5127)
+
+PB: Automated Goal adaptivity
+
+[#5273](https://github.com/firedrakeproject/firedrake/pull/5273)
+
+
 ## Team catch up (if time)
 
 ## Date of next meeting
