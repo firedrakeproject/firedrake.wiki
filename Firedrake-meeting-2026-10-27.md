@@ -69,4 +69,4 @@ Other:
 
 ## Date of next meeting
 
-1500 UTC [2026-11-03](./Firedrake-meeting-2026-11-03)
+1600 UTC [2026-11-03](./Firedrake-meeting-2026-11-03)
