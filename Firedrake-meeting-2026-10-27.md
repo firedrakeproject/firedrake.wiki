@@ -20,6 +20,12 @@ Present:
 
 Apologies: LC
 
+# AC: Cache cell-facet data on meshes - Which strategy to adopt?
+
+Firedrake PR [PR#5298](https://github.com/firedrakeproject/firedrake/pull/5298)
+
+FIAT PR [PR#303](https://github.com/firedrakeproject/fiat/pull/303)
+
 ## Merge PRs
 
 PB: DirichletBC on a different space (reviewed in July) [#5127](https://github.com/firedrakeproject/firedrake/pull/5127)
