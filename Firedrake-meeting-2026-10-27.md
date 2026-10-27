@@ -1,4 +1,4 @@
-Date and time 2026-10-27 1600 UTC+1
+Date and time 2026-10-27 1600 UTC
 
 # Action Items
 1. **Pick Chair and Minuter** (AC to pick)
@@ -16,9 +16,14 @@ Date and time 2026-10-27 1600 UTC+1
 
 # Agenda
 
-Present:
+Present: JHC, DG, DH, EB, AC, IM, PB, DRS
 
-Apologies: LC
+Apologies: LC, CW
+
+Minutes:
+On the TODO:
+- AC to advertise training event
+- Next week(CW returns) we need to start reviewing notebooks
 
 ## AC: Cache cell-facet data on meshes - Which strategy to adopt?
 
@@ -26,17 +31,42 @@ Firedrake PR [PR#5298](https://github.com/firedrakeproject/firedrake/pull/5298)
 
 FIAT PR [PR#303](https://github.com/firedrakeproject/fiat/pull/303)
 
+Minutes:
+ - General discussion, make facet embedding maps should be a cached property of the reference cell
+ - Question if its worth going via facet coordinates or should we reengineer to not do that.
+     - In general, this is fine as everything is on reference cells and therefore nice.
+ - Approved pending final few changes.
+
+
 ## Merge PRs
 
 PB: DirichletBC on a different space (reviewed in July) [#5127](https://github.com/firedrakeproject/firedrake/pull/5127)
 
+Minutes:
+ - Key comment about keeping the bcs from previous review has been addressed, with test.
+ - Request to add the second order taylor test.
+
 PB: Automated Goal adaptivity [#5273](https://github.com/firedrakeproject/firedrake/pull/5273)
+Minutes:
+ - Change to how options naming works as suggested by Josh.
 
 DRS: Fix for restricted elements [fiat#306](https://github.com/firedrakeproject/fiat/pull/306)
+Minutes:
+ - uncontroversial
+ - Other than following the UFL typing.
+ - Approved, merged
 
+Other:
+[#5568](https://github.com/firedrakeproject/firedrake/pull/5568)
+- Wrap Reduced Functional in External operator
+- We love composability
+- Comment about using the space of the control as the norm to check updates.
+
+[#5565](https://github.com/firedrakeproject/firedrake/pull/5565)
+- Add Tom Bendall to authors
 
 ## Team catch up (if time)
 
 ## Date of next meeting
 
-1600 UTC+0100 [2026-11-03](./Firedrake-meeting-2026-11-03)
+1500 UTC [2026-11-03](./Firedrake-meeting-2026-11-03)
