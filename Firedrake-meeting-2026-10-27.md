@@ -18,7 +18,7 @@ Date and time 2026-10-27 1600 UTC+1
 
 Present:
 
-Apologies:
+Apologies: LC
 
 ## Merge PRs
 
