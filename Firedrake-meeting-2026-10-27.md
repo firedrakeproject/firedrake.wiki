@@ -26,6 +26,8 @@ PB: DirichletBC on a different space (reviewed in July) [#5127](https://github.c
 
 PB: Automated Goal adaptivity [#5273](https://github.com/firedrakeproject/firedrake/pull/5273)
 
+DRS: Fix for restricted elements [fiat#306](https://github.com/firedrakeproject/fiat/pull/306)
+
 
 ## Team catch up (if time)
 
