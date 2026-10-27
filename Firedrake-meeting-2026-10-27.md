@@ -20,7 +20,7 @@ Present:
 
 Apologies: LC
 
-# AC: Cache cell-facet data on meshes - Which strategy to adopt?
+## AC: Cache cell-facet data on meshes - Which strategy to adopt?
 
 Firedrake PR [PR#5298](https://github.com/firedrakeproject/firedrake/pull/5298)
 
