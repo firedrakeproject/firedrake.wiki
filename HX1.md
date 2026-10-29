@@ -1,6 +1,6 @@
 
 
-```
+```bash
 #!/bin/bash
 # Firedrake + PETSc installation using the foss-2025b buildenv toolchain.
 #
