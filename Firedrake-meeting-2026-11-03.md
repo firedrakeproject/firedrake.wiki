@@ -13,7 +13,6 @@ Date and time 2026-11-03 1600 UTC
 1. ALL: Review notebooks in advance of training.
 1. ANY: Migrate ngsPETSc code into Firedrake ([minutes](https://github.com/firedrakeproject/firedrake/wiki/Firedrake-meeting-2026-10-13#uz-ngspetsc-dependency-status))
 1. ANY: Create a deprecation GitHub project so we remember to go back and remove old deprecation warnings.
-1. AF/PB/DH: overlap between ⁠[Firedrake PR #5526](https://github.com/firedrakeproject/firedrake/pull/5526) and ⁠[UFL PR #532](https://github.com/FEniCS/ufl/pull/532), particularly whether the new UFL DAG traversal machinery can replace the existing multi-pass tree restructuring in Firedrake while handling all relevant cases.
 
 # Agenda
 
@@ -24,6 +23,8 @@ Apologies:
 ## PB: Charlie Parker
 
 Charlie will be contributing to FIAT, mostly reviewing new element PRs.
+
+## AF/PB/DH: overlap between ⁠[Firedrake PR #5526](https://github.com/firedrakeproject/firedrake/pull/5526) and ⁠[UFL PR #532](https://github.com/FEniCS/ufl/pull/532), particularly whether the new UFL DAG traversal machinery can replace the existing multi-pass tree restructuring in Firedrake while handling all relevant cases.
 
 ## Merge PRs
 
