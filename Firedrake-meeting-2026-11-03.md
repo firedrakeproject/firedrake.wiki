@@ -21,6 +21,10 @@ Present:
 
 Apologies:
 
+## PB: Charlie Parker
+
+Charlie will be contributing to FIAT, mostly reviewing new element PRs.
+
 ## Merge PRs
 
 ## Team catch up (if time)
