@@ -17,7 +17,7 @@ Date and time 2026-11-10 1600 UTC
 
 # Agenda
 
-Present: IM, AC, DH, EB, LC, AF, CP, PB, RK
+Present:
 
 Apologies:
 
