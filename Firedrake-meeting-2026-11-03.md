@@ -14,7 +14,7 @@ Date and time 2026-11-03 1600 UTC
 1. ANY: Migrate ngsPETSc code into Firedrake ([minutes](https://github.com/firedrakeproject/firedrake/wiki/Firedrake-meeting-2026-10-13#uz-ngspetsc-dependency-status))
 1. ANY: Create a deprecation GitHub project so we remember to go back and remove old deprecation warnings.
 
-## Minutes
+### Minutes
 
 - Wait for Connor to come back to us regarding sign ups
 - Involved presenters: PB, CW, LC, AC
@@ -49,7 +49,7 @@ particularly whether the new UFL DAG traversal machinery can replace the propose
 
 Restructuring for the relevant case is tested https://github.com/FEniCS/ufl/pull/544/changes/9695e2ce599046b311bba416548ab3d3ef0e26e6
 
-## Minutes
+### Minutes
 
 - Get confirmation from Fenics re UFL PR
 - Authorship issue for transferring code from Firedrake to UFL (fine as Nacime is an author of UFL)
