@@ -34,6 +34,8 @@ Conflicts in
 
 particularly whether the new UFL DAG traversal machinery can replace the proposed multi-pass tree restructuring in Firedrake while handling all relevant cases.
 
+Restructuring for the relevant case is tested https://github.com/FEniCS/ufl/pull/544/changes/9695e2ce599046b311bba416548ab3d3ef0e26e6
+
 ## Merge PRs
 
 ## Team catch up (if time)
