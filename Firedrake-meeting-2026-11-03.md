@@ -24,7 +24,7 @@ Apologies:
 
 Charlie will be contributing to FIAT, mostly reviewing new element PRs.
 
-## AF/PB/DH: BaseForm retructuring
+## AF/PB/DH: BaseForm restructuring
 
 overlap between ⁠[Firedrake PR #5526](https://github.com/firedrakeproject/firedrake/pull/5526) and ⁠[UFL PR #532](https://github.com/FEniCS/ufl/pull/532)
 
