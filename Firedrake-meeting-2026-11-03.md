@@ -24,7 +24,11 @@ Apologies:
 
 Charlie will be contributing to FIAT, mostly reviewing new element PRs.
 
-## AF/PB/DH: overlap between ⁠[Firedrake PR #5526](https://github.com/firedrakeproject/firedrake/pull/5526) and ⁠[UFL PR #532](https://github.com/FEniCS/ufl/pull/532), particularly whether the new UFL DAG traversal machinery can replace the existing multi-pass tree restructuring in Firedrake while handling all relevant cases.
+## AF/PB/DH: BaseForm retructuring
+
+overlap between ⁠[Firedrake PR #5526](https://github.com/firedrakeproject/firedrake/pull/5526) and ⁠[UFL PR #532](https://github.com/FEniCS/ufl/pull/532)
+
+particularly whether the new UFL DAG traversal machinery can replace the existing multi-pass tree restructuring in Firedrake while handling all relevant cases.
 
 ## Merge PRs
 
