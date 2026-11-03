@@ -38,6 +38,8 @@ Restructuring for the relevant case is tested https://github.com/FEniCS/ufl/pull
 
 ## Merge PRs
 
+PB: https://github.com/firedrakeproject/firedrake/pull/5273
+
 ## Team catch up (if time)
 
 ## Date of next meeting
