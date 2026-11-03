@@ -49,7 +49,7 @@ particularly whether the new UFL DAG traversal machinery can replace the propose
 
 Restructuring for the relevant case is tested https://github.com/FEniCS/ufl/pull/544/changes/9695e2ce599046b311bba416548ab3d3ef0e26e6
 
-### Minutes
+## Minutes
 
 - Get confirmation from Fenics re UFL PR
 - Authorship issue for transferring code from Firedrake to UFL (fine as Nacime is an author of UFL)
