@@ -21,6 +21,12 @@ Present:
 
 Apologies:
 
+## CW: adjoint bug
+
+https://github.com/firedrakeproject/firedrake/issues/5571
+
+Expert opinions welcome.
+
 ## Merge PRs
 
 ## Team catch up (if time)
