@@ -21,6 +21,10 @@ Present:
 
 Apologies:
 
+## DH: Firedrake tutorial TOMORROW!
+
+https://github.com/firedrakeproject/firedrake/pull/5616
+
 ## CW: adjoint bug
 
 https://github.com/firedrakeproject/firedrake/issues/5571
