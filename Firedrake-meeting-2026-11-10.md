@@ -35,6 +35,8 @@ Then https://github.com/firedrakeproject/firedrake/pull/5553 (just an FYI, I don
 
 ## Merge PRs
 
+- LC: https://github.com/firedrakeproject/firedrake/pull/5285
+
 ## Team catch up (if time)
 
 ## Date of next meeting
