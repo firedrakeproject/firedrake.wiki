@@ -43,6 +43,8 @@ Then https://github.com/firedrakeproject/firedrake/pull/5553 (just an FYI, I don
 
 - LC: https://github.com/firedrakeproject/firedrake/pull/5260
 
+- PB: https://github.com/firedrakeproject/firedrake/pull/5258
+
 ## Team catch up (if time)
 
 ## Date of next meeting
