@@ -22,7 +22,8 @@ if typing.TYPE_CHECKING:
 ### Docstrings
 
 * [PEP 257](https://peps.python.org/pep-0257/) (docstrings) should be followed.
-* Docstrings should be written in [numpydoc format](https://numpydoc.readthedocs.io/en/latest/format.html). Since type hinting is used it is not necessary to specify the type of function arguments in the docstring (unfortunately the return type still needs to be documented, [ref](https://github.com/sphinx-doc/sphinx/issues/5887)). Occasionally it is fine to have a different type description in the numpydoc if it would otherwise expose a complicated internal detail (e.g. `WithGeometry` vs `FunctionSpace`).
+* Docstrings should be written in [numpydoc format](https://numpydoc.readthedocs.io/en/latest/format.html). Type hints do not appear in the generated API documentation and so types must be included in the docstring.
+* Occasionally it is fine to have a different type description in the numpydoc vs the type hints if it would otherwise expose a complicated internal detail (e.g. `WithGeometry` vs `FunctionSpace`).
 
 ### Existing code
 
