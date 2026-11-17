@@ -12,7 +12,7 @@ Date and time 2026-11-17 1600 UTC
 
 # Agenda
 
-Present: AC, DH, CW, D
+Present: AC, DH, CW, DG, IM, PB, EB
 
 Apologies:
 
@@ -32,12 +32,17 @@ Open PR limit = 10, unlimited draft PRs.
 
 DH: FIAT should have the defelement names
 
-### ZeroBaseForm
+### ZeroBaseForm in TSFC
+
+[ufl release](https://github.com/FEniCS/ufl/pull/556) approved
+
+[firedrake release](https://github.com/firedrakeproject/firedrake/pull/5623) changes requested
 
 [ufl main](https://github.com/FEniCS/ufl/pull/555)
-[ufl release](https://github.com/FEniCS/ufl/pull/556) approved
+
 [firedrake main](https://github.com/firedrakeproject/firedrake/pull/5624)
-[firedrake release](https://github.com/firedrakeproject/firedrake/pull/5623)
+
+### [5590](https://github.com/firedrakeproject/firedrake/pull/5590) changes requested
 
 
 ## Team catch up (if time)
