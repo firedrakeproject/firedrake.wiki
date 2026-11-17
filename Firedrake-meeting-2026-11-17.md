@@ -34,11 +34,11 @@ PB should finish it up, alongside with DefElement API
 
 ### ZeroBaseForm in TSFC
 
-- [ufl release](https://github.com/FEniCS/ufl/pull/556) approved
+- [ufl release](https://github.com/FEniCS/ufl/pull/557) approved
 
 - [firedrake release](https://github.com/firedrakeproject/firedrake/pull/5623) changes requested
 
-- [ufl main](https://github.com/FEniCS/ufl/pull/555)
+- [ufl main](https://github.com/FEniCS/ufl/pull/556)
 
 - [firedrake main](https://github.com/firedrakeproject/firedrake/pull/5624)
 
