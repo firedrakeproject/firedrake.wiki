@@ -22,7 +22,7 @@ Could we have a limit on the number of PRs a single contributor can open?
 
 Idea: maximum 10 PRs ready for review and 10 draft PRs per repository? Any additional PRs that are opened beyond that can be closed?
 
-Open PR limit = 10. unlimited draft PRs. Smaller PRs.
+Open PR limit = 10. Unlimited draft PRs. Smaller PRs.
 
 ## Merge PRs
 
