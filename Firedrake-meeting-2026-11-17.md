@@ -26,7 +26,7 @@ Open PR limit = 10. Unlimited draft PRs. Smaller PRs.
 
 ## Merge PRs
 
-### DefElement [5622](https://github.com/firedrakeproject/firedrake/pull/5622)
+### Docs: Links to DefElement [5622](https://github.com/firedrakeproject/firedrake/pull/5622)
 
 DH: FIAT should have the defelement names
 
