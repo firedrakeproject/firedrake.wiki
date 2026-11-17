@@ -26,19 +26,21 @@ Open PR limit = 10. Unlimited draft PRs. Smaller PRs.
 
 ## Merge PRs
 
-### Docs: Links to DefElement [5622](https://github.com/firedrakeproject/firedrake/pull/5622)
+### EB: Docs: Links to DefElement [5622](https://github.com/firedrakeproject/firedrake/pull/5622) 
 
 DH: FIAT should have the defelement names
 
+PB should finish it up, alongside with DefElement API
+
 ### ZeroBaseForm in TSFC
 
-[ufl release](https://github.com/FEniCS/ufl/pull/556) approved
+- [ufl release](https://github.com/FEniCS/ufl/pull/556) approved
 
-[firedrake release](https://github.com/firedrakeproject/firedrake/pull/5623) changes requested
+- [firedrake release](https://github.com/firedrakeproject/firedrake/pull/5623) changes requested
 
-[ufl main](https://github.com/FEniCS/ufl/pull/555)
+- [ufl main](https://github.com/FEniCS/ufl/pull/555)
 
-[firedrake main](https://github.com/firedrakeproject/firedrake/pull/5624)
+- [firedrake main](https://github.com/firedrakeproject/firedrake/pull/5624)
 
 ### [5590](https://github.com/firedrakeproject/firedrake/pull/5590) changes requested
 
