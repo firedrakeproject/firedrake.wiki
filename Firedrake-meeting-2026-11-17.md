@@ -44,6 +44,7 @@ PB should finish it up, alongside with DefElement API
 
 ### [5590](https://github.com/firedrakeproject/firedrake/pull/5590) changes requested
 
+### [5572](https://github.com/firedrakeproject/firedrake/pull/5572) merge when green
 
 ## Team catch up (if time)
 
