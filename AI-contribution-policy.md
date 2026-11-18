@@ -11,3 +11,5 @@ It is also worth stating some critical requirements for all PRs that would be ea
 
 1. The code must have first been run locally to verify that it works.
 1. Submissions should be targeted and well designed with good abstractions. We will not accept PRs with diffs that are far larger than necessary for the contribution they provide.
+
+To mitigate the reviewer burden of having to deal with many AI-generated pull requests, there is a per-contributor, per-repository limit of 10 PRs that can be 'ready for review' (i.e. not a draft) at any one time. Contributors exceeding this limit will be asked to mark some of them as draft, or they will be closed.
