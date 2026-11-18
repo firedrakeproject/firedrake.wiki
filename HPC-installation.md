@@ -5,7 +5,7 @@ For platforms where Apptainer/Singularity is installed it is possible to convert
 - [Setting up `module load firedrake` (courtesy of G-ADOPT)](https://github.com/dsroberts/firedrake-hpc-cd)
 - [Archer2](https://github.com/firedrakeproject/firedrake/wiki/Archer2)
 - [HX1](./HX1)
-- [HX1: Firedrake and asQ (2026)](HX1:-Firedrake-and-asQ-%282026%29)
+- [HX1: Firedrake and asQ (2026)](<https://github.com/firedrakeproject/firedrake/wiki/HX1:-Firedrake-and-asQ-(2026)>)
 
 ## Archive
 
