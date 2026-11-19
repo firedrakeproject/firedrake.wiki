@@ -6,9 +6,10 @@ The meeting is held via Zoom:
 - Password: Sa7GN*
 
 ## Upcoming meetings
-- [2026-11-17](./Firedrake-meeting-2026-11-17)
+- [2026-11-24](./Firedrake-meeting-2026-11-24)
 
 ## Past meetings
+- [2026-11-17](./Firedrake-meeting-2026-11-17)
 - [2026-11-10](./Firedrake-meeting-2026-11-10)
 - [2026-11-03](./Firedrake-meeting-2026-11-03)
 - [2026-10-27](./Firedrake-meeting-2026-10-27)
