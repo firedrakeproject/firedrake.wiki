@@ -20,6 +20,10 @@ Apologies:
 
 What has been merged into Firedrake (`main` and `release`), FIAT, pyadjoint etc since the last meeting?
 
+## CW adjoint help
+
+https://github.com/dolfin-adjoint/pyadjoint/pull/283
+
 ## Merge PRs
 
 ## Team catch up
