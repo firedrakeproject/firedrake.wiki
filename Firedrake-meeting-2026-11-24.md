@@ -28,13 +28,13 @@ https://github.com/dolfin-adjoint/pyadjoint/pull/283
 
 Pre-existing, not regressions
 
-[Firedrake 5688](https://github.com/firedrakeproject/firedrake/pull/5688)
+[Firedrake #5688](https://github.com/firedrakeproject/firedrake/pull/5688)
 
 [UFL #571](https://github.com/FEniCS/ufl/pull/571)
 
 [FInAT #316](https://github.com/firedrakeproject/fiat/pull/316)
 
-[GEM #317](https://github.com/firedrakeproject/fiat/pull/317)
+[GEM #317](https://github.com/firedrakeproject/fiat/pull/317) -> harder, needed for 5690
 
 
 
