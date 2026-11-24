@@ -24,7 +24,7 @@ What has been merged into Firedrake (`main` and `release`), FIAT, pyadjoint etc 
 
 https://github.com/dolfin-adjoint/pyadjoint/pull/283
 
-## Bugs [5687](https://github.com/firedrakeproject/firedrake/issues/5687) [5687](https://github.com/firedrakeproject/firedrake/issues/5686): interpolate(VectorElement(ZanyElement))
+## Bugs interpolate(VectorElement(ZanyElement)) [5687](https://github.com/firedrakeproject/firedrake/issues/5687)[5687],(https://github.com/firedrakeproject/firedrake/issues/5686), [5690](https://github.com/firedrakeproject/firedrake/issues/5690):
 
 Pre-existing, not regressions
 
