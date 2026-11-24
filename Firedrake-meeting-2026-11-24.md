@@ -24,6 +24,14 @@ What has been merged into Firedrake (`main` and `release`), FIAT, pyadjoint etc 
 
 https://github.com/dolfin-adjoint/pyadjoint/pull/283
 
+## PB Fieldsplit, Function.sub() and FunctionSpace.sub()
+
+[VectorFunctionSpace](https://github.com/firedrakeproject/firedrake/pull/5652) Make Function.sub() always return a Function in FunctionSpace.sub()
+
+[Fieldsplit](https://github.com/firedrakeproject/firedrake/pull/5645) Support sub(tuple) for fielsplit and adjoint
+
+[Slate](https://github.com/firedrakeproject/firedrake/pull/5648) Use sub(tuple) for multifield hybridisation
+
 ## Merge PRs
 
 ## Team catch up
