@@ -34,7 +34,7 @@ Pre-existing, not regressions
 
 [FInAT #316](https://github.com/firedrakeproject/fiat/pull/316)
 
-[GEM #317](https://github.com/firedrakeproject/fiat/pull/317) -> harder, needed for 5690
+[GEM #317](https://github.com/firedrakeproject/fiat/pull/317) -> harder, FactorizationError with ListTensor 5690 
 
 
 
