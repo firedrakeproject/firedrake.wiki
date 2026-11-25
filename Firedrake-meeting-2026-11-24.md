@@ -10,19 +10,28 @@ Date and time 2026-11-24 1600 UTC
 1. ANY: Create a deprecation GitHub project so we remember to go back and remove old deprecation warnings.
 1. PB: draft or close PRs (limit of 10 non-draft PRs)
 
-# Agenda
+# Minutes
 
-Present:
+Present: CW (minuter), PB, IM, DH, AC
 
 Apologies:
 
-## (New recurring item?) Update on recent merges
+## Hackathon
+
+* ACTION POINT CW: Prod Leo, Jemma (+minions), Chris Richardson, Colin, Ado
+
+## Update on recent merges
 
 What has been merged into Firedrake (`main` and `release`), FIAT, pyadjoint etc since the last meeting?
 
+* [Firedrake `main`](https://github.com/firedrakeproject/firedrake/commits/main/)
+* [Firedrake `release`](https://github.com/firedrakeproject/firedrake/commits/release/)
+
 ## CW adjoint help
 
-https://github.com/dolfin-adjoint/pyadjoint/pull/283
+https://github.com/dolfin-adjoint/pyadjoint/pull/285
+
+* Approved
 
 ## Bugs in VectorElement(ZanyElement) [5687](https://github.com/firedrakeproject/firedrake/issues/5687), [5687](https://github.com/firedrakeproject/firedrake/issues/5686), [5690](https://github.com/firedrakeproject/firedrake/issues/5690):
 
@@ -32,11 +41,15 @@ Pre-existing, not regressions
 
 [UFL #571](https://github.com/FEniCS/ufl/pull/571)
 
+* base form operator `_function_space` should be the thing that is mapped into - fix that bug instead
+
 [FInAT #316](https://github.com/firedrakeproject/fiat/pull/316)
+
+* changes requested
 
 [GEM #317](https://github.com/firedrakeproject/fiat/pull/317) -> harder, FactorizationError with ListTensor 5690 
 
-
+* No time to review
 
 ## PB Fieldsplit, Function.sub() and FunctionSpace.sub()
 
@@ -46,10 +59,17 @@ Pre-existing, not regressions
 
 [Slate](https://github.com/firedrakeproject/firedrake/pull/5648) Use sub(tuple) for multifield hybridisation
 
+No time to review.
+
+## AF https://github.com/firedrakeproject/firedrake/pull/5709
+
+* Interesting proposal, raises a lot of questions, especially regarding parallel semantics.
+* CW: Is concerned about Function(R), Constant(), RealSpace() as nearly equivalent concepts. In particular Constant and RealSpace are basically the same and should be combined.
+
 ## Merge PRs
 
 ## Team catch up
 
 ## Date of next meeting
 
-1600 UTC [2026-11-2](./Firedrake-meeting-2026-12-01)
+1600 UTC [2026-12-01](./Firedrake-meeting-2026-12-01)
