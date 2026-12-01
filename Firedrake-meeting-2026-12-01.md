@@ -16,6 +16,10 @@ Present:
 
 Apologies:
 
+## PB: move this meeting to Thursday 4PM?
+
+From January onwards
+
 ## Update on recent merges
 
 What has been merged into Firedrake (`main` and `release`), FIAT, pyadjoint etc since the last meeting?
