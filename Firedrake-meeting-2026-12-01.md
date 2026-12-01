@@ -34,6 +34,10 @@ From January onwards
 - Is matrix-free application sufficient initially when a trial or test function belongs to the scalar space? Forward and Hermitian-transpose tests passed on one and two ranks in real and complex builds. [Matrix implementation](https://github.com/adofarsi/firedrake/commit/a6b64e038d777035ca004d859e3d7b2a558f3bef) · [Test results](https://github.com/adofarsi/firedrake/actions/runs/45698178643)
 - Should the Real element for this space live in FInAT? Scalar, vector and tensor tests passed with the element in Firedrake. Moving it to FInAT remains untested. [Commit that introduced the Real element](https://github.com/adofarsi/firedrake/commit/05b45cdba2a4318c17133c7eb3d064a702f39b00)
 
+## CW: -O1 instead of -O2
+
+In https://github.com/firedrakeproject/firedrake/pull/5731 I moved from -O3 -ffast-math to -O2. This isn't enough for CI to pass (complex mode). Can/should we go to -O1?
+
 
 ## Merge PRs
 
