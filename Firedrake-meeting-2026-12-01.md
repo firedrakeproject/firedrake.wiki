@@ -16,7 +16,7 @@ Present:
 
 Apologies:
 
-## PB: move this meeting to Thursday 4PM?
+## PB: move meeting time to Thursday 4PM?
 
 From January onwards
 
