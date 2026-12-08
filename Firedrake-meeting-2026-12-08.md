@@ -1,4 +1,4 @@
-Date and time 2026-12-01 1600 UTC
+Date and time 2026-12-08 1300 UTC
 
 # Action Items
 1. **Pick Chair and Minuter** (?? to pick)
@@ -12,9 +12,9 @@ Date and time 2026-12-01 1600 UTC
 
 # Agenda
 
-Present: 
+Present: LC, DH, AC, CW, IM
 
-Apologies: 
+Apologies: PB
 
 ## Documentation hackathons
 
@@ -26,6 +26,17 @@ What has been merged into Firedrake (`main` and `release`), FIAT, pyadjoint etc 
 * [Firedrake `release`](https://github.com/firedrakeproject/firedrake/commits/release/)
 
 ## Merge PRs
+
+- email people about documentation hackathon
+- complex failing due to missed `inner`
+- 5784: this is fine.
+- 4638, Josh's NLVS adjoint stuff. This has been going on in parallel for a long time.
+	- ask Sia & Angus to rebase onto main and get it ready to merge
+- 5766, this is fine
+- 5790, yes
+	- UFL 582: unclear, pablo is reviewing
+- 5734, approved. Force merged
+- How to deal with the huge number of PRs? Answers on a postcard please
 
 ## Team catch up
 
