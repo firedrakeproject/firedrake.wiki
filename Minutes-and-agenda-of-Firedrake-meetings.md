@@ -9,7 +9,7 @@ The meeting is held via Zoom:
 - [2026-12-15](./Firedrake-meeting-2026-12-15)
 
 ## Past meetings
-- [2026-12-08](./Firedrake-meeting-2026-12-01)
+- [2026-12-08](./Firedrake-meeting-2026-12-08)
 - [2026-12-01](./Firedrake-meeting-2026-12-01)
 - [2026-11-24](./Firedrake-meeting-2026-11-24)
 - [2026-11-17](./Firedrake-meeting-2026-11-17)
