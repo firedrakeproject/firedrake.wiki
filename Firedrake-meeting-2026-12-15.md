@@ -1,7 +1,7 @@
 Date and time 2026-12-15 1600 UTC
 
 # Action Items
-1. **Pick Chair and Minuter** (?? to pick)
+1. **Pick Chair and Minuter** (LC to pick)
 1. ALL: (ongoing) **triage the open issues and confirm if they are indeed still open** (and perhaps provide labels)
 1. DH: Talk to GregVernon about [PR#2116](https://github.com/firedrakeproject/firedrake/pull/2116).
 1. JHC: New manual release
