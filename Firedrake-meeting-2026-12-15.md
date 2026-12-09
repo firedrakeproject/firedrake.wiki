@@ -16,7 +16,16 @@ Present:
 
 Apologies:
 
+## Update on recent merges
+
+What has been merged into Firedrake (`main` and `release`), FIAT, pyadjoint etc since the last meeting?
+
+* [Firedrake `main`](https://github.com/firedrakeproject/firedrake/commits/main/)
+* [Firedrake `release`](https://github.com/firedrakeproject/firedrake/commits/release/)
+
 ## Merge PRs
+
+[Non-draft PRs needing review](https://github.com/firedrakeproject/firedrake/pulls?q=is%3Apr+state%3Aopen+draft%3Afalse+review%3Arequired)
 
 ## Team catch up
 
