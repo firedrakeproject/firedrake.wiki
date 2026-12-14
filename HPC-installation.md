@@ -6,6 +6,7 @@ For platforms where Apptainer/Singularity is installed it is possible to convert
 - [Archer2](https://github.com/firedrakeproject/firedrake/wiki/Archer2)
 - [HX1](./HX1)
 - [HX1: Firedrake and asQ (2026)](<https://github.com/firedrakeproject/firedrake/wiki/HX1:-Firedrake-and-asQ-(2026)>)
+- [Cirrus](./Cirrus)
 
 ## Archive
 
