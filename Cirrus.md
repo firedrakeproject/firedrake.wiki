@@ -1,3 +1,5 @@
+[Cirrus documentation](https://docs.cirrus.ac.uk/)
+
 This build process is valid as of October 2026
 
 This slurm job will install PETSc into a subdirectory (named `firedrake-dev`) of the location you submit the job from. This should be an appropriate directory underneath `/epccfs` depending on your project and username.
