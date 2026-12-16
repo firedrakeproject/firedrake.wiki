@@ -29,3 +29,4 @@ What has been merged into Firedrake (`main` and `release`), FIAT, pyadjoint etc 
 ## Team catch up
 
 ## Date of next meeting
+1600 UTC [2027-01-05](./Firedrake-meeting-2027-01-05)
